@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evan Beltran-Delaunay – étudiant en cybersécurité</title>
+<meta name="description" content="Étudiant en bachelor cybersécurité à l’ESAIP Angers. Parcours, stages, compétences et projets.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><b>EBD</b><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a><a href="assets/CV-Evan-Beltran-Delaunay.pdf" download>CV</a></div></nav>
+
+<main class="wrap">
+<header class="hero">
+  <img class="photo" src="assets/photo.jpg" alt="Portrait d’Evan Beltran-Delaunay" width="236" height="315">
+  <div>
+    <h1>Evan<br><span>Beltran-Delaunay</span></h1>
+    <p class="role">Étudiant en bachelor cybersécurité à l’ESAIP, à Angers.</p>
+    <p>Étudiant en bachelor cybersécurité à l'ESAIP (Angers), je me forme à la sécurité des systèmes d'information, à l'administration des réseaux et à la programmation. Issu d'un bac général avec les spécialités mathématiques, NSI et physique-chimie, j'ai pu découvrir le métier en conditions réelles lors d'un stage au sein de la Direction numérique mutualisée de Cap Atlantique, où j'ai participé à l'administration du réseau et du parc informatique ainsi qu'à la gestion des demandes utilisateurs.</p>
+    <p>Rigoureux et autonome, j'ai développé le sens du travail en équipe et du leadership à travers le scoutisme et la co-présidence d'une association lycéenne. Je recherche aujourd'hui un stage en cybersécurité ou en administration systèmes et réseaux, afin de mettre en pratique mes compétences et de continuer à progresser.</p>
+    <p>Ce site retrace mon parcours. Vous pouvez aussi ouvrir le terminal pour le visiter autrement.</p>
+    <div class="links">
+      <a class="btn fill" href="assets/CV-Evan-Beltran-Delaunay.pdf" download>Télécharger mon CV</a>
+      <button class="btn" id="openTerm" type="button">Ouvrir le terminal</button>
+      <a class="btn" href="https://github.com/SkylightCrash" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/evan-beltran-delaunay-1629453a1/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="parcours">
+  <h2>Parcours</h2>
+  <p class="sub">Du plus récent au plus ancien. Cliquez sur « détails » pour en voir plus.</p>
+  <div class="filters" id="filters"></div>
+  <ol id="tl"></ol>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <p class="sub">Ce que j’ai appris en cours, en stage et sur le terrain.</p>
+  <div class="cols">
+    <div><h3>Technique</h3><ul class="tags"><li>Python</li><li>HTML / CSS / JS</li><li>Windows</li><li>Linux</li><li>macOS</li><li>Administration réseaux</li><li>Parc informatique</li><li>Sécurité des SI</li><li>Gestion de tickets</li><li>Usinage (Hurco VM10)</li></ul></div>
+    <div><h3>Humain</h3><ul class="tags"><li>Communication</li><li>Leadership</li><li>Travail d’équipe</li><li>Autonomie</li><li>Relation client</li></ul></div>
+    <div><h3>Langues</h3>
+      <div class="lang"><span>Anglais</span><span class="dots" title="B1"><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i></span><span>B1</span></div>
+      <div class="lang"><span>Espagnol</span><span class="dots" title="B2"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></span><span>B2</span></div>
+      <h3 style="margin-top:1.4rem">Loisirs</h3>
+      <ul class="tags"><li>Scoutisme</li><li>Course à pied</li><li>Accordéon diatonique</li><li>Judo (ceinture marron)</li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Me contacter</h2>
+  <p>Je cherche des stages et des opportunités en cybersécurité et en informatique. Je suis détenteur du permis B.</p>
+  <div class="links">
+    <a class="btn" href="assets/CV-Evan-Beltran-Delaunay.pdf" download>Télécharger mon CV</a>
+    <a class="btn" href="mailto:evan.beltrandelaunay@gmail.com">evan.beltrandelaunay@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/evan-beltran-delaunay-1629453a1/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/SkylightCrash" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></footer>
+
+<div class="win" id="win" role="dialog" aria-label="Terminal interactif">
+  <div class="bar" id="bar">
+    <div class="ctl">
+      <button class="x" type="button" title="Fermer" aria-label="Fermer">×</button>
+      <button class="m" type="button" title="Réduire" aria-label="Réduire">–</button>
+      <button class="z" type="button" title="Agrandir / restaurer" aria-label="Agrandir ou restaurer">+</button>
+      <button class="s" type="button" title="Mettre sur le côté" aria-label="Mettre sur le côté">▸</button>
+    </div>
+    <span>evan@portfolio: ~</span>
+  </div>
+  <div id="out" aria-live="polite"></div>
+  <form id="f" autocomplete="off"><label for="in">$</label><input id="in" placeholder="tape help puis Entrée" spellcheck="false" autocapitalize="off" aria-label="Tape une commande, par exemple help"></form>
+  <div class="chips" id="chips"></div>
+</div>
+<button id="dock" type="button" hidden>▣ terminal</button>
+<script src="script.js"></script>
+</body>
+</html>
